@@ -1,0 +1,45 @@
+  "full_name": "habd8445-cmd/expressBookReviews",
+  "private": false,
+  "owner": {
+    "login": "habd8445-cmd",
+    "id": 277445066,
+    "node_id": "U_kgDOEIl5yg",
+--
+  "fork": true,
+  "url": "https://api.github.com/repos/habd8445-cmd/expressBookReviews",
+  "forks_url": "https://api.github.com/repos/habd8445-cmd/expressBookReviews/forks",
+  "keys_url": "https://api.github.com/repos/habd8445-cmd/expressBookReviews/keys{/key_id}",
+  "collaborators_url": "https://api.github.com/repos/habd8445-cmd/expressBookReviews/collaborators{/collaborator}",
+  "teams_url": "https://api.github.com/repos/habd8445-cmd/expressBookReviews/teams",
+--
+  "parent": {
+    "id": 533628036,
+    "node_id": "R_kgDOH86EhA",
+    "name": "expressBookReviews",
+    "full_name": "ibm-developer-skills-network/expressBookReviews",
+    "private": false,
+    "owner": {
+      "login": "ibm-developer-skills-network",
+      "id": 70551872,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjcwNTUxODcy",
+--
+    "fork": false,
+    "url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews",
+    "forks_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/forks",
+    "keys_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/teams",
+--
+    "full_name": "ibm-developer-skills-network/expressBookReviews",
+    "private": false,
+    "owner": {
+      "login": "ibm-developer-skills-network",
+      "id": 70551872,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjcwNTUxODcy",
+--
+    "fork": false,
+    "url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews",
+    "forks_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/forks",
+    "keys_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/ibm-developer-skills-network/expressBookReviews/teams",
